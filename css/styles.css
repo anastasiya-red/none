@@ -1,0 +1,133 @@
+body {
+    background-color: #4E82A5; /* #89ACC6 */
+    font-family: 'Lucida Sans Unicode', sans-serif;
+        color: rgb(255, 255, 255);
+    }
+
+h1 {
+    text-align: center;
+    color: #284C64
+    }
+
+span {
+    color: #b4b0b0;
+    }
+
+nav {
+    display: flex;
+    height: 10vh   
+}
+
+.nav-container {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    background-color: #4E82A5;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    }
+
+.nav-container > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    }
+
+.nav-container a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: normal;
+    transition: all 0.3s ease;
+    letter-spacing: 2px;
+    }
+
+.nav-container a:hover {
+    color: rgb(255, 255, 255);
+    transform: scalex(1.5);
+    transition: transform 4s ease
+    }
+
+.nav-container-center { grid-area: 1 / 5 / 3 / 9;}
+.nav-container-2 { grid-area: 2 / 1 / 3 / 3;}
+.nav-container-3 { grid-area: 2 / 3 / 3 / 5;}
+.nav-container-4 { grid-area: 2 / 9 / 3 / 11;}
+.nav-container-5 { grid-area: 2 / 11 / 3 / 13;}
+
+
+.video-container {
+    display: flex;
+    height: 90vh;
+    align-items: center;
+    justify-content: center;
+}
+        
+.video-player {
+    display: flex;
+    max-width: 100vw;
+    max-height: 100%;
+    object-fit: cover;
+    transition: opacity 1s ease-in-out;
+}
+        
+        
+p {
+    display: flex;
+    height: 50vh;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@media screen and (max-width: 800px) {
+
+    body {
+    background-color: #4E82A5;
+    font-family: 'Lucida Sans Unicode', sans-serif;
+        color: rgb(255, 255, 255);
+    }
+
+    nav {
+    display: flex;
+    height: auto   
+    }
+    
+    .nav-container {
+        display: grid;
+        width: 100%;
+        background-color: #4E82A5;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 1fr);
+        height: auto;
+        min-height: 200px;
+    }
+    
+        .nav-container-center { grid-area: 1 / 1 / 2 / 2; }
+        .nav-container-2 { grid-area: 2 / 1 / 3 / 2; }
+        .nav-container-3 { grid-area: 3 / 1 / 4 / 2; }
+        .nav-container-4 { grid-area: 4 / 1 / 5 / 2; }
+        .nav-container-5 { grid-area: 5 / 1 / 6 / 2; }
+
+    .video-container {
+        display: flex;
+        height: auto;
+        align-items: center;
+        justify-content: center;
+    }
+            
+    .video-player {
+        display: flex;
+        width: 100%;
+        max-height: 100%;
+        object-fit: cover;
+        transition: opacity 1s ease-in-out;
+    }
+            
+            
+    p {
+        display: flex;
+        height: 50vh;
+        align-items: center;
+        justify-content: center;
+    }
+}
